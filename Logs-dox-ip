@@ -259,4 +259,4 @@ local function ejecutarLogUnaVez()
 end
 
 task.spawn(ejecutarLogUnaVez)
-.
+
